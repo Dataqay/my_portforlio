@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataQay | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+
+  <!-- Font Awesome (defer) -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous" defer></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==== Theme Toggle ==== -->
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <!-- ==== Preloader ==== -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- ==== Hero ==== -->
+  <header class="hero fade-in">
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <img src="assets/logo.png" alt="DataQay logo" class="logo">
+      <h1>DataQay</h1>
+      <p id="hero-tagline"></p>
+      <a href="assets/DataQay_CV.pdf" class="cv-btn" download>Download CV</a>
+    </div>
+  </header>
+
+  <!-- ==== About ==== -->
+  <section id="about" class="section fade-in">
+    <h2>About Me</h2>
+    <p>I am a passionate learner in Data Science and Artificial Intelligence. I enjoy building projects that solve real-world problems and exploring advanced machine learning and computer vision techniques. My background includes B.Sc. in Statistics, and I continuously seek to expand my skills through practical experience and independent learning.</p>
+    <p><strong>Hobbies & Interests:</strong> Coding, AI research, reading tech articles, and exploring innovative solutions.</p>
+  </section>
+
+  <!-- ==== Skills ==== -->
+  <section id="skills" class="section fade-in">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill"><i class="fab fa-python"></i> Python</div>
+      <div class="skill"><i class="fas fa-brain"></i> Machine Learning</div>
+      <div class="skill"><i class="fas fa-robot"></i> Deep Learning</div>
+      <div class="skill"><i class="fas fa-camera"></i> Computer Vision</div>
+      <div class="skill"><i class="fas fa-chart-line"></i> Data Visualization</div>
+      <div class="skill"><i class="fab fa-r-project"></i> R</div>
+      <div class="skill"><i class="fas fa-database"></i> SQL</div>
+      <div class="skill"><i class="fas fa-server"></i> Flask</div>
+      <div class="skill"><i class="fab fa-github"></i> Git/GitHub</div>
+    </div>
+  </section>
+
+  <!-- ==== Projects ==== -->
+  <section id="projects" class="section fade-in">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card" data-project="p1">
+        <h3>Student Performance Predictor</h3>
+        <p>Predicts student math scores using ML. (Python, Flask, sklearn)</p>
+      </div>
+      <div class="project-card" data-project="p2">
+        <h3>Portfolio Website</h3>
+        <p>A fully custom personal portfolio. (HTML, CSS, JS)</p>
+      </div>
+      <div class="project-card" data-project="p3">
+        <h3>AI Chatbot</h3>
+        <p>Independent AI model for conversation. (Python, Transformers)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Project Modal ==== -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <span id="close-modal" class="close" aria-label="Close modal">x</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <img id="modal-img" class="modal-img" alt="" style="display:none;">
+      <a id="modal-link" href="#" target="_blank" class="modal-btn">View Project</a>
+    </div>
+  </div>
+
+  <!-- ==== Certificates ==== -->
+  <section id="certificates" class="section fade-in">
+    <h2>Certificates & Achievements</h2>
+    <ul class="cert-list">
+      <li>Data Science Professional Certificate – XYZ Institute (2025)</li>
+      <li>Machine Learning Specialization – ABC Academy (2024)</li>
+    </ul>
+  </section>
+
+  <!-- ==== Timeline ==== -->
+  <section id="timeline" class="section fade-in">
+    <h2>Achievements Timeline</h2>
+    <div class="timeline">
+      <div class="timeline-item left">
+        <div class="content"><h3>2024</h3><p>Completed Machine Learning Specialization.</p></div>
+      </div>
+      <div class="timeline-item right">
+        <div class="content"><h3>2025</h3><p>Built independent AI chatbot using Transformers.</p></div>
+      </div>
+      <div class="timeline-item left">
+        <div class="content"><h3>2025</h3><p>Developed Student Performance Predictor (Flask).</p></div>
+      </div>
+      <div class="timeline-item right">
+        <div class="content"><h3>2025</h3><p>Launched fully customized portfolio website.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Contact ==== -->
+  <section id="contact" class="section fade-in">
+    <h2>Contact</h2>
+    <ul class="contact-links">
+      <li>Email: <a href="mailto:alqoyyim001@gmail.com">alqoyyim001@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/iq-data-tech" target="_blank">iq-data-tech</a></li>
+      <li>GitHub: <a href="https://github.com/Dataqay" target="_blank">DataQay</a></li>
+    </ul>
+  </section>
+
+  <!-- ==== Scroll-to-Top ==== -->
+  <button id="topBtn" class="top-btn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- ==== Scripts ==== -->
+  <script src="script.js" defer></script>
+</body>
+</html>
